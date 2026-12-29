@@ -1,6 +1,15 @@
 {
-  "originHash" : "3f84dd513ed6e47cbe485e1d46874fb39759aa292fda7f21e6aee4264a569be3",
+  "originHash" : "bc7df0b0b1c9f1564c21957b79249a85b0f177ea914c015689b8a356cf1ae40e",
   "pins" : [
+    {
+      "identity" : "git-wrapper",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/rexcosta/git-wrapper",
+      "state" : {
+        "revision" : "0f3914e13133ddfa2281a86e91780f28261ab193",
+        "version" : "1.0.0"
+      }
+    },
     {
       "identity" : "swift-subprocess",
       "kind" : "remoteSourceControl",

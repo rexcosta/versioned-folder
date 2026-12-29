@@ -5,7 +5,7 @@ let package = Package(
     name: "versioned-folder",
     platforms: [.macOS(.v14)],
     products: [.library(name: "VersionedFolder", targets: ["VersionedFolder"])],
-    dependencies: [.package(path: "../git-wrapper")],
+    dependencies: [.package(url: "https://github.com/rexcosta/git-wrapper", from: "1.0.0")],
     targets: [
         .target(name: "VersionedFolder", dependencies: [.product(name: "GitClient", package: "git-wrapper")]),
         // A test starts it, and kills it while it works.
